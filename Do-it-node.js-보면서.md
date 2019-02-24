@@ -1,4 +1,4 @@
-function add(a, b, callback) {
+`function add(a, b, callback) {
     var result = a + b;
     callback(result);
 
@@ -17,4 +17,4 @@ var add_history = add (10, 10, function(result) {
 
 console.log('결과값으로 받은 함수 실행 결과 : ' + add_history());
 console.log('결과값으로 받은 함수 실행 결과 : ' + add_history());
-console.log('결과값으로 받은 함수 실행 결과 : ' + add_history());
+console.log('결과값으로 받은 함수 실행 결과 : ' + add_history());`
